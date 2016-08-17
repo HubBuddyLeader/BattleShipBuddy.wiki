@@ -11,4 +11,4 @@ To begin play each player will arrange their ships, in any order, on one of thei
 
 Once both players have set up their ships they will take turns firing shots in attempt to sink the others ships.
 
-Turns work by one player giving a coordinate on the grid (A9, C3, J5) and attempt to hit one of the opponents ship. After a shot is taken the player will record their shots on their other grid, a white marker for a miss and a red marker for a hit. If the shot was a miss then the turn passes to the other player but if was a hit they can over turn. Play continues until one player wins by sinking all their opponents battleships.
+Turns work by one player giving a coordinate on the grid (A9, C3, J5) and attempt to hit one of the opponents ship. After a shot is taken the player will say if the shot was a "hit" or "miss" and both players will record their shots on their tracking  grid, a white marker for a miss and a red marker for a hit. If the shot was a miss then the turn passes to the other player but if was a hit they can over turn. Play continues until one player wins by sinking all their opponents battleships.
