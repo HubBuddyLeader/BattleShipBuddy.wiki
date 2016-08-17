@@ -1,1 +1,1 @@
-New Page
+![Credits](Images/Highscore.png)
