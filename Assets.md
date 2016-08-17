@@ -1,7 +1,7 @@
 # List Of Assets
 
-1. * Battle Ship Main Menu
-2. * Types Of Ships
+1. Battle Ship Main Menu
+2. Types Of Ships
 * Aircraft carrier
 * Battleship
 * Cruiser
