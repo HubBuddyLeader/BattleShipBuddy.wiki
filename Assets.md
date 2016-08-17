@@ -9,6 +9,6 @@ Cruiser
 Destroyer
 Submarine
 
-## ** Boards**
+## **Boards**
 Single Player Board
 Multiplayer Board
