@@ -18,3 +18,16 @@ Multiplayer Board
 ## **Game End Screen**
 
 ## **Game Sounds**
+Game Background music
+
+Error sounds
+
+Successful Hit sound
+
+Lose sound 
+
+Sink sound 
+
+Watershot sound
+
+Winning sound
