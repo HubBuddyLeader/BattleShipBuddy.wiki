@@ -1,1 +1,10 @@
-New Page
+List Of Assets
+
+Battle Ship Main Menu
+
+**Types Of Ships**
+Aircraft carrier
+Battleship
+Cruiser
+Destroyer
+Submarine
