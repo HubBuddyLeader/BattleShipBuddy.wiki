@@ -1,17 +1,21 @@
 # List Of Assets
 
-## * Battle Ship Main Menu
-## * Types Of Ships
+## Battle Ship Main Menu
+
+## Types Of Ships
 * Aircraft carrier
 * Battleship
 * Cruiser
 * Destroyer
 * Submarine
-## * Boards
+
+## Boards
 * Single Player Board
 * Multiplayer Board
-## * Game End Screen
-## * Game Sounds
+
+## Game End Screen
+
+## Game Sounds
 * Game Background music
 * Error sounds
 * Successful Hit sound
