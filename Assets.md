@@ -1,8 +1,6 @@
 # List Of Assets
 
-h
-sfd
-fdsf
+*Battle Ship Main Menu
 
 ## **Battle Ship Main Menu**
 
