@@ -10,9 +10,4 @@ Before play begins, each player secretly arranges their ships on their primary g
 Desktop - Windows XP only.
 
 **Visual/Audio Style**
-
-
-
-
-
--Radhika Gupta
+Nil
