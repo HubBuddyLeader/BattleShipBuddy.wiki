@@ -1,7 +1,8 @@
 # **Functionality:**
 
 Issues
-- Boat placement, When trying to place boats can disappear off the screen
+- Boat placement, When placing boats they will place spaces below selected area.
+  If you try to place on top of another ship the ship will dissappear
 - Can only play when small boat is selected
 - When playing the game, if you try to fire on a square you have already clicked
   the counter will increase but your turn wont end.
