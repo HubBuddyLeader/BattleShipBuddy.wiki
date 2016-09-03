@@ -1,5 +1,6 @@
 To do / Extension. 
 
+- Ships don't rotate properly
 - Add a multiple player feature
 - Add harder levels of difficulty 
 - Improvement to game score screen
